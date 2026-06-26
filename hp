@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Technical & Professional Skills</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f7fc;
+            margin:40px;
+        }
+        .container{
+            max-width:900px;
+            margin:auto;
+            background:#fff;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+        h1{
+            text-align:center;
+            color:#0d47a1;
+        }
+        h2{
+            color:#1565c0;
+            border-bottom:2px solid #1565c0;
+            padding-bottom:5px;
+        }
+        ul{
+            line-height:1.8;
+        }
+        li{
+            margin-bottom:8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Technical & Professional Skills</h1>
+
+    <h2>Programming Languages</h2>
+    <ul>
+        <li>Java</li>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>SQL</li>
+    </ul>
+
+    <h2>Web Technologies</h2>
+    <ul>
+        <li>Responsive Web Design</li>
+        <li>Frontend Development</li>
+        <li>Form Validation</li>
+        <li>Basic Backend Integration</li>
+    </ul>
+
+    <h2>Database</h2>
+    <ul>
+        <li>MySQL</li>
+        <li>Database Management System (DBMS)</li>
+        <li>SQL Queries</li>
+        <li>Database Design</li>
+    </ul>
+
+    <h2>Tools & Software</h2>
+    <ul>
+        <li>Visual Studio Code</li>
+        <li>XAMPP</li>
+        <li>Git & GitHub (Basic)</li>
+        <li>Microsoft Office</li>
+    </ul>
+
+    <h2>Core Computer Science</h2>
+    <ul>
+        <li>Object-Oriented Programming (OOP)</li>
+        <li>Data Structures & Algorithms (Basic)</li>
+        <li>Operating Systems (Basic)</li>
+        <li>Software Engineering</li>
+    </ul>
+
+    <h2>Project Domains</h2>
+    <ul>
+        <li>Hospital Management System</li>
+        <li>Medical Camp Portal</li>
+        <li>Railway Reservation System</li>
+        <li>MoodMate - Emotion Aware Wellness App</li>
+    </ul>
+
+    <h2>Professional Skills</h2>
+    <ul>
+        <li>Problem Solving</li>
+        <li>Analytical Thinking</li>
+        <li>Communication Skills</li>
+        <li>Team Collaboration</li>
+        <li>Time Management</li>
+        <li>Leadership</li>
+        <li>Adaptability</li>
+        <li>Quick Learning</li>
+    </ul>
+
+</div>
+
+</body>
+</html>
